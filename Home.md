@@ -1,3 +1,4 @@
 Welcome to the CopilotForXcode wiki!
 
-Please check the sidebar for pages ========>>>
+[Frequently Asked Questions](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions)
+[Possible Network Requests](https://github.com/intitni/CopilotForXcode/wiki/Possible-Network-Requests)
