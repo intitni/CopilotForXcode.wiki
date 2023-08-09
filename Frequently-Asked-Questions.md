@@ -1,14 +1,18 @@
 ## The App
 
+### Q: Do I have to keep the app running?
+
+A: You don't have to keep the host app running. The service app will launch whenever Xcode launches.
+
 ### Q: The extension doesn't show up in the `Editor` menu.
 
 A: Please make sure `Copilot` is turned on in `System Settings.app > Privacy & Security > Extensions > Xcode Source Editor Extension`.
 
 ### Q: The extension says it can't connect to the XPC service/helper or the XPC Service version loading never ends.
 
-A: If you have just updated the app from an old version, make sure you have restarted the XPC Service.
+A: Please make sure the app is in the Applications folder. Use the setup launch agent button to set up the launch agent and restart the app. 
 
-Please make sure you have set up Launch Agents, try running `launchctl list | grep com.intii` from the terminal, and see if `com.intii.CopilotForXcode.ExtensionService` exists. If not, check `~/Library/LaunchAgents` to see if `com.intii.CopilotForXcode.ExtensionService.plist` exists and the program path matches the location of the app. If they don't, and the button in the app fails to create them, please try to do it by hand.
+If the button in the app doesn't work, please try to do it by hand.
 
 This is an example of the .plist file. Please note that the application path may need to be adjusted based on your installation location.
 
