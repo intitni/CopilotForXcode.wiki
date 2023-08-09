@@ -126,7 +126,7 @@ A: No, they don't have any public API for it yet.
 
 ### Q: Codeium not generating suggestion.
 
-A: You can turn on the verbose log toggle from the Codeium service settings to view the activity in the Console.app. To see the logs specifically from the Codeium language server, use the filter Codeium. If you see errors like "invalid Metadata.IdeVersion", please make sure you have setup the active Xcode with `sudo xcode-select -s <path/to/>Xcode.app`. (Because we are getting the version number from `/usr/bin/xcodebuild -version`, if you have a better solution, please let me know.)
+A: You can turn on the verbose log toggle from the Codeium service settings to view the activity in the Console.app. To see the logs specifically from the Codeium language server, use the filter Codeium. 
 
 ### Q: Can I use the Codeium Chat
 
