@@ -84,7 +84,7 @@ A: Please ensure that the Path to Node correctly points to a valid Node executab
 
 If you are using Node version `v16` or anything lower, consider updating to a newer version of Node.
 
-If you're using `nodenv`, use the path that points to a specific version of Node, such as `/Users/username/.nodenv/versions/19.8.1/bin/node`.
+If you're using `nodenv` or other version manager that uses executable shimming, use the path that points to a specific version of Node, such as `/Users/username/.nodenv/versions/19.8.1/bin/node`.
 
 You can also try setting "run node with" to other options.
 
