@@ -96,11 +96,11 @@ If none of the above is working for you, you can observe the logs posted by the 
 
 You can turn on verbose log and see if anything useful is printing on the console.
 
-### Q: Host app shows `timeout` when signing in to GitHub Copilot.
+### Q: Host app shows `timeout` (or other errors) when signing in to GitHub Copilot.
 
 A: The language server seems to be not working correctly. You can observe the logs posted by the language server using the Console.app. Set up the filter to the process `CopilotForXcodeExtensionService` and subsystem `com.chimehq.JSONRPC` to show only the logs from the language server. See if there is anything you can do.
 
-Also, make sure you are not doing any thing in you hosts file about GitHub.
+Also, make sure you are **not doing any thing in you hosts file about GitHub**.
 
 ### Q: I have signed in to my GitHub account, but the app doesn't generate any suggestions.
 
