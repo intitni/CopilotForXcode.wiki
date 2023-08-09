@@ -65,7 +65,7 @@ Please ensure that you have enabled the Source Editor Extension in the System Se
 
 A: If it only happens after updating Copilot for Xcode, It's an expected behavior, please restart Xcode to to let it reload the extension to finish the update. If it happens in other cases, please open an issue to let me know.
 
-## Q: I clicked the accept button but nothing happens.
+### Q: I clicked the accept button but nothing happens.
 
 A: 1. Make sure you have setup the Xcode source editor extension, as described in README.md.
 2. Make sure there is only one Copilot for Xcode.app exists. Xcode is quite stupid in recognizing the correct extension.
@@ -114,11 +114,19 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 1. Check you GitHub Copilot settings in the host app, make sure the status is OK.
 2. You can observe the logs posted by the language server using the Console.app. Set up the filter to the process `CopilotForXcodeExtensionService`. See if there is anything you can do.
 
+### Q: Can I use the GitHub Copilot Chat
+
+A: No, they don't have any public API for it yet.
+
 ## Codeium
 
-## Q: Codeium not generating suggestion.
+### Q: Codeium not generating suggestion.
 
 A: You can turn on the verbose log toggle from the Codeium service settings to view the activity in the Console.app. To see the logs specifically from the Codeium language server, use the filter Codeium. If you see errors like "invalid Metadata.IdeVersion", please make sure you have setup the active Xcode with `sudo xcode-select -s <path/to/>Xcode.app`. (Because we are getting the version number from `/usr/bin/xcodebuild -version`, if you have a better solution, please let me know.)
+
+### Q: Can I use the Codeium Chat
+
+A: No, they don't have any public API for it yet.
 
 ## Chat
 
