@@ -2,7 +2,7 @@
 
 ### Q: Do I have to keep the app running?
 
-A: You don't have to keep the host app running. The service app will launch whenever Xcode launches.
+A: You don't have to keep the host app running. The service app will launch whenever Xcode launches or a command is called. If the service app crashes, you can run a command to restart it.
 
 ### Q: The extension doesn't show up in the `Editor` menu.
 
