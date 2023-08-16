@@ -91,9 +91,9 @@ You can also try setting "run node with" to other options.
 **After making changes, be sure to restart both the host app and the helper app.**
 
 If none of the above is working for you, you can observe the logs posted by the language server using the Console.app. 
-- Set up the filter to the `category: GitHubCopilot` to show only the logs from the language server. See if there is anything you can do. 
-- Set up the filter to `process:CopilotForXcodeExtensionService` to show only logs from the helper app.
-- Set up the filter to `process:Copilot for Xcode` to show only logs from the host app.
+- Set the filter to the `category: GitHubCopilot` to show only the logs from the language server. See if there is anything you can do. 
+- Set the filter to `process:CopilotForXcodeExtensionService` to show only logs from the helper app.
+- Set the filter to `process:Copilot for Xcode` to show only logs from the host app.
 
 You can turn on verbose log and see if anything useful is printing on the console.
 
