@@ -2,7 +2,7 @@ Many of the features in Copilot for Xcode are available for free, but some of th
 
 With a Plus license key,
 
-- You will have access to **all features released within one year of the purchase**.
+- You will have access to **all features released within one year of (or before) the purchase**.
 - Even after the first year, the license will **remain valid, allowing you to continue using all previously unlocked features** and receiving updates and bug fixes.
 - If there is a new feature you want to unlock, you can choose to obtain a new license.
 
