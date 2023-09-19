@@ -7,3 +7,5 @@ Welcome to the CopilotForXcode wiki!
 [Plus License Key](https://github.com/intitni/CopilotForXcode/wiki/Plus-License-Key)
 
 [Using LocalAI to Chat with Custom Models](https://github.com/intitni/CopilotForXcode/wiki/Using-LocalAI-to-Chat-with-Custom-Models)
+
+[Make the Suggestions More Useful and Accurate](https://github.com/intitni/CopilotForXcode/wiki/Make-the-Suggestions-More-Useful-and-Accurate)
