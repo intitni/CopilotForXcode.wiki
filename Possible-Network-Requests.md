@@ -37,9 +37,9 @@
 
 ## From Node (Runs the GitHub Copilot language server)
 
-- Any domain belongs to GitHub the is called by the GitHub Copilot language server.
+- Any domain belongs to GitHub that is called by the GitHub Copilot language server.
 - Any domain you set in the GitHub Copilot proxy settings
 
 ## From language_server (Codeium language server)
 
-- Any domain belongs to Codeium the is called by the Codeium language server.
+- Any domain belongs to Codeium that is called by the Codeium language server.
