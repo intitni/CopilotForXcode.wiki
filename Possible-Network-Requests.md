@@ -7,10 +7,8 @@
   - every 24 hours if a license key is available.
   
   The request contains only the license key, the email address (only on activation), and an instance id. You are free to MITM the request to see what data is sent.
-- The OpenAI Base URL
-  - when you click the "Test" button in OpenAI settings.
-- Then Azure OpenAI Base URL
-  - when you click the "Test" button in Azure settings.
+- The Chat/Embedding model Base URL
+  - when you click the "Test" button in the settings.
 - https://api.codeium.com
   - when you sign-in your Codeium account
 - https://github.com/
@@ -26,9 +24,9 @@
   - every 24 hours if a license key is available.
 
   The request contains only the license key and an instance id. You are free to MITM the request to see what data is sent.
-- The OpenAI Base URL
-  - when you use the chat feature with chat/embedding provider set to OpenAI.
-  - when you use the prompt to code feature with chat/embedding provider set to Azure OpenAI.
+- The Chat/Embedding model Base URL
+  - when you use the chat feature.
+  - when you use the prompt to code feature.
 - The Bing Search Endpoint in Bing Search settings.
   - when you use the search plugin and `@web` scope in chat.
 - https://github.com/
