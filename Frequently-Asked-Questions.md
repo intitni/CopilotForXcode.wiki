@@ -147,6 +147,12 @@ A: No, they don't have any public API for it yet.
 
 A: To access GPT-4 models, you must join the waitlist and await approval from OpenAI, even if you've subscribed to ChatGPT Plus. The available models in the app are based on OpenAI's documentation, but not all GPT-4 models are currently available to the public.
 
+### Q: I ask the bot what model it's using, but the answer is incorrect
+
+A: The bot doesn't know what model it's using, but I will try to reply to you as if it knows. 
+
+You can get the correct answer from ChatGPT because they have added this information to the system prompt for you. But every token is money, we didn't include this into the system prompt.
+
 ## Others
 
 ### Q: Will it work in future Xcode updates?
