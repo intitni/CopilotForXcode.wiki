@@ -16,7 +16,7 @@ Please try using the setup launch agent button to set up the launch agent and re
 
 If the button in the app doesn't work, please try **one of** the following:
 
-- Opened Login Items under System Settings and give "Allow in the background permission" to Copilot for Xcode.
+- Open Login Items under System Settings and give "Allow in the background permission" to Copilot for Xcode.
 - Reboot the Mac, and try setting up again.
 - Or create the launch agent by hand.
 
