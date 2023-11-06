@@ -141,6 +141,14 @@ A: You can turn on the verbose log toggle from the Codeium service settings to v
 
 A: No, they don't have any public API for it yet.
 
+## Suggestion 
+
+### Q: The editor jumps when I accept a suggestion
+
+A: It happens when the "Copilot" menu grays out or you have enabled "Always accept suggestion with Accessibility API" in the advanced tab.
+
+For the first case, please restart Xcode.
+
 ## Chat
 
 ### Q: When I tried to use gpt-4 models, I got message "The model: gpt-4-xx does not exist".
