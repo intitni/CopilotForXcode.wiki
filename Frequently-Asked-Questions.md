@@ -10,38 +10,45 @@ A: Please make sure `Copilot` is turned on in `System Settings.app > Privacy & S
 
 ### Q: The extension says it can't connect to the XPC service/helper or the XPC Service version loading never ends.
 
-A: Please make sure the app is in the Applications folder. Use the setup launch agent button to set up the launch agent and restart the app. 
+A: Please make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
 
-If the button in the app doesn't work, please try to do it by hand.
+Use the setup launch agent button to set up the launch agent and restart the app. 
 
-This is an example of the .plist file. Please note that the application path may need to be adjusted based on your installation location.
+If the button in the app doesn't work, please try the following:
 
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>Label</key>
-    <string>com.intii.CopilotForXcode.ExtensionService</string>
-    <key>Program</key>
-    <string>/Applications/Copilot for Xcode.app/Contents/Applications/CopilotForXcodeExtensionService.app/Contents/MacOS/CopilotForXcodeExtensionService</string>
-    <key>MachServices</key>
+- Opened Login Items under System Settings and give "Allow in the background permission" to Copilot for Xcode.
+- Or create the launch agent by hand
+
+    This is an example of the .plist file. Please note that the application path may need to be adjusted based on your installation location.
+
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
     <dict>
-        <key>com.intii.CopilotForXcode.ExtensionService</key>
-        <true/>
-    </dict>
-    <key>AssociatedBundleIdentifiers</key>
-    <array>
-        <string>com.intii.CopilotForXcode</string>
+        <key>Label</key>
         <string>com.intii.CopilotForXcode.ExtensionService</string>
-    </array>
-</dict>
-</plist>
-```
+        <key>Program</key>
+        <string>/Applications/Copilot for Xcode.app/Contents/Applications/CopilotForXcodeExtensionService.app/Contents/MacOS/CopilotForXcodeExtensionService</string>
+        <key>MachServices</key>
+        <dict>
+            <key>com.intii.CopilotForXcode.ExtensionService</key>
+            <true/>
+        </dict>
+        <key>AssociatedBundleIdentifiers</key>
+        <array>
+            <string>com.intii.CopilotForXcode</string>
+            <string>com.intii.CopilotForXcode.ExtensionService</string>
+        </array>
+    </dict>
+    </plist>
+    ```
 
-After creating the file, set the proper permissions: `chmod 755 ~/Library/LaunchAgents/com.intii.CopilotForXcode.ExtensionService.plist`.
-
-If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
+    After creating the file, run these from the terminal: 
+    ```
+    chmod 755 ~/Library/LaunchAgents/com.intii.CopilotForXcode.ExtensionService.plist
+    launchctl load ~/Library/LaunchAgents/com.intii.CopilotForXcode.ExtensionService.plist
+    ```
 
 ### Q: The extension complains that it has no access to the Accessibility API
 
