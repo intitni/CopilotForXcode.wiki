@@ -1,3 +1,6 @@
+> Host app: Copilot for Xcode.app
+> Service app: CopilotForXcodeServiceExtension.app
+
 ## The App
 
 ### Q: Do I have to keep the app running?
