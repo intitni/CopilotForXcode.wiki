@@ -1,4 +1,5 @@
 > Host app: Copilot for Xcode.app
+>
 > Service app: CopilotForXcodeServiceExtension.app
 
 ## The App
