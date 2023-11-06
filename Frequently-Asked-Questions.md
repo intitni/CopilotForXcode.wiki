@@ -12,12 +12,13 @@ A: Please make sure `Copilot` is turned on in `System Settings.app > Privacy & S
 
 A: Please make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
 
-Use the setup launch agent button to set up the launch agent and restart the app. 
+Please try using the setup launch agent button to set up the launch agent and restart the app. 
 
-If the button in the app doesn't work, please try the following:
+If the button in the app doesn't work, please try **one of** the following:
 
 - Opened Login Items under System Settings and give "Allow in the background permission" to Copilot for Xcode.
-- Or create the launch agent by hand
+- Reboot the Mac, and try setting up again.
+- Or create the launch agent by hand.
 
     This is an example of the .plist file. Please note that the application path may need to be adjusted based on your installation location.
 
