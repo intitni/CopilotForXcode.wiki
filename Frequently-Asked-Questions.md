@@ -157,7 +157,7 @@ For the first case, please restart Xcode.
 
 ### Q: When I tried to use gpt-4 models, I got message "The model: gpt-4-xx does not exist".
 
-A: To access GPT-4 models, you must join the waitlist and await approval from OpenAI, even if you've subscribed to ChatGPT Plus. The available models in the app are based on OpenAI's documentation, but not all GPT-4 models are currently available to the public.
+A: To access GPT-4 models, please check [the link from OpenAI](https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4) for details.
 
 ### Q: I ask the bot what model it's using, but the answer is incorrect
 
