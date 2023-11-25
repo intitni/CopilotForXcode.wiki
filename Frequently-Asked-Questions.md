@@ -155,6 +155,12 @@ For the first case, please restart Xcode.
 
 ## Chat
 
+### Q: I have subscribed to ChatGPT Plus but..
+
+A: The ChatGPT Plus and the ChatGPT API key are different products using different billing systems, and ChatGPT Plus is **only** available at chat.openai.com. 
+
+Please get an API key from [https://platform.openai.com/account/api-keys](https://platform.openai.com/account/api-keys) and blame OpenAI for the mess. You may have to enter some billing details before the API key works, you can find more details from [openai.com](https://openai.com)
+
 ### Q: When I tried to use gpt-4 models, I got message "The model: gpt-4-xx does not exist".
 
 A: To access GPT-4 models, please check [the link from OpenAI](https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4) for details.
