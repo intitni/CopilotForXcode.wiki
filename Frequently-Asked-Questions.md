@@ -81,12 +81,11 @@ Please ensure that you have enabled the Source Editor Extension in the System Se
 
 A: If it only happens after updating Copilot for Xcode, It's an expected behavior, please restart Xcode to to let it reload the extension to finish the update. If it happens in other cases, please open an issue to let me know.
 
-### Q: I clicked the accept button but nothing happens.
+### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
 
-A: 1. Make sure you have setup the Xcode source editor extension, as described in README.md.
-2. Make sure there is only one Copilot for Xcode.app exists. Xcode is quite stupid in recognizing the correct extension.
-3. Make sure the `Copilot` menu is available under Xcode menu - Editor. If it's not there, restart Xcode.
-4. If it's not fixed, you can try turning on Always accept suggestions with Accessibility API in advanced settings if you are sure that the app is correctly setup.
+A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. So please remember to restart Xcode after updating the extension.
+
+Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
 
 ## GitHub Copilot
 
