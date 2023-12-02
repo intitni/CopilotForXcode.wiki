@@ -83,7 +83,7 @@ A: If it only happens after updating Copilot for Xcode, It's an expected behavio
 
 ### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
 
-A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. So please remember to restart Xcode after updating the extension.
+A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
 
 Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
 
