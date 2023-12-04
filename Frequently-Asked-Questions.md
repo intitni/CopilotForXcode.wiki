@@ -87,6 +87,8 @@ A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilo
 
 Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
 
+You can also give the toggle "Trigger command with Accessibility API" in the advanced settings. Please open an issue if this toggle fixes the problem.
+
 ## GitHub Copilot
 
 ### Q: Host app shows `Server unavailable, please make sure you have installed Node`, or GitHub Copilot not working.
