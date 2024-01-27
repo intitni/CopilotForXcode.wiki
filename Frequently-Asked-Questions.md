@@ -138,7 +138,7 @@ A: No, they don't have any public API for it yet.
 
 ## Codeium
 
-### Q: Codeium not generating suggestion.
+### Q: Codeium not generating suggestions.
 
 A: You can turn on the verbose log toggle from the Codeium service settings to view the activity in the Console.app. To see the logs specifically from the Codeium language server, use the filter Codeium. 
 
@@ -162,7 +162,7 @@ A: The ChatGPT Plus and the ChatGPT API key are different products using differe
 
 Please get an API key from [https://platform.openai.com/account/api-keys](https://platform.openai.com/account/api-keys) and blame OpenAI for the mess. You may have to enter some billing details before the API key works, you can find more details from [openai.com](https://openai.com).
 
-### Q: When I tried to use gpt-4 models, I got message "The model: gpt-4-xx does not exist".
+### Q: When I tried to use gpt-4 models, I got the message "The model: gpt-4-xx does not exist".
 
 A: To access GPT-4 models, please check [the link from OpenAI](https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4) for details.
 
@@ -170,7 +170,19 @@ A: To access GPT-4 models, please check [the link from OpenAI](https://help.open
 
 A: The bot doesn't know what model it's using, but I will try to reply to you as if it knows. 
 
-You can get the correct answer from ChatGPT because they have added this information to the system prompt for you. But every token is money, we didn't include this into the system prompt.
+You can get the correct answer from ChatGPT because they have added this information to the system prompt for you. But every token is money, we didn't include this in the system prompt.
+
+## Plus License
+
+### Q: How to deactivate the license key?
+
+A: If you have the key activated in Copilot for Xcode, you can click "Deactivate" in the Plus tab to deactivate.
+
+If you have just got a new Mac but forgot to deactivate it before selling it, you can still deactivate it following [this instruction](https://github.com/intitni/CopilotForXcode/wiki/Deactivating-Plus-License-Key-on-Lemon-Squeezy)
+
+If the app can't find your activation after an update, it may be that the key is missing for some unknown reason. Please follow [the same instructions](https://github.com/intitni/CopilotForXcode/wiki/Deactivating-Plus-License-Key-on-Lemon-Squeezy) to deactivate it.
+
+If you can't access the order details on Lemon Squeezy, you can contact me to deactivate it for you.
 
 ## Others
 
