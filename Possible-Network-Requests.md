@@ -4,6 +4,7 @@
   - when you activate the license key.
   - when you deactivate the license key.
   - when you open the app if a license key is available.
+  - when you validate the license key manually.
   - every 24 hours if a license key is available.
   
   The request contains only the license key, the email address (only on activation), and an instance id. You are free to MITM the request to see what data is sent.
