@@ -182,7 +182,7 @@ If you have just got a new Mac but forgot to deactivate it before selling it, yo
 
 If the app can't find your activation after an update, it may be that the key is missing for some unknown reason. Please follow [the same instructions](https://github.com/intitni/CopilotForXcode/wiki/Deactivating-Plus-License-Key-on-Lemon-Squeezy) to deactivate it.
 
-If you can't access the order details on Lemon Squeezy, you can contact me to deactivate it for you.
+If you can't access the order details on Lemon Squeezy, you can [contact me](mailto:customersupport@intii.com) to deactivate it for you.
 
 ## Others
 
