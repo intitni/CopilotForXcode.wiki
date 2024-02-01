@@ -63,9 +63,9 @@ A: Please check if the [Accessibility API permission](https://github.com/intitni
 
 A: Try typing something in the editor and wait for a little while, if you see an animation from the real-time suggestion indicator or the floating widget, that means the real-time suggestion is correctly triggered. 
 
-### Q: I quit the helper app accidentally, how do I restart it?
+### Q: I quit the service app accidentally, how do I restart it?
 
-A: Every time you run a command, open Xcode, open Copilot for Xcode.app, the helper app will be launched.
+A: Every time you run a command, open Xcode, open Copilot for Xcode.app, the service app will be launched.
 
 ### Q: How do I remove commands from the KeyBinding settings page if they are no longer available?
 
