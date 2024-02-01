@@ -81,6 +81,10 @@ Please ensure that you have enabled the Source Editor Extension in the System Se
 
 A: If it only happens after updating Copilot for Xcode, It's an expected behavior, please restart Xcode to to let it reload the extension to finish the update. If it happens in other cases, please open an issue to let me know.
 
+### Q: When I accept the suggestion, the editor jumps.
+
+A: The app is using a fallback solution to accept the suggestion because the Copilot menu grays out. Please check the previous FAQ for details.
+
 ### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
 
 A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
