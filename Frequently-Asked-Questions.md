@@ -2,6 +2,14 @@
 >
 > Service app: CopilotForXcodeExtensionService.app
 
+- [The App](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#the-app)
+- [GitHub Copilot](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#github-copilot)
+- [Codeium](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#codeium)
+- [Suggestion Feature](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#suggestion)
+- [Chat Feature](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#chat)
+- [Plus License](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#plus-license)
+- [Others](https://github.com/intitni/CopilotForXcode/wiki/Frequently-Asked-Questions#others)
+
 ## The App
 
 ### Q: Do I have to keep the app running?
