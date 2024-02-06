@@ -142,7 +142,7 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 
 ### Q: Can I use the GitHub Copilot Chat
 
-A: No, they don't have any public API for it yet.
+A: It's under investigation and not ETA available yet.
 
 ## Codeium
 
@@ -152,7 +152,7 @@ A: You can turn on the verbose log toggle from the Codeium service settings to v
 
 ### Q: Can I use the Codeium Chat
 
-A: No, they don't have any public API for it yet.
+A: It's under investigation and not ETA available yet.
 
 ## Suggestion 
 
