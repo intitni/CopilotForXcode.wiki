@@ -5,7 +5,7 @@ It's recommended to use [LM Studio](https://lmstudio.ai) to run models locally.
 To use it, you can
 
 1. Download the latest version from their website.
-2. Search for a model you want from either the home tab or search tab.
+2. Download a model you want from either the home tab or search tab.
 3. Go to local server tab, select the model you just downloaded to load it.
 4. Click "Start Server" to start it. You can find the base url in the "Client Code Example", it looks like `http://localhost:1234`.
   <img width="800" alt="Screenshot 2024-02-06 at 14 55 56" src="https://github.com/intitni/CopilotForXcode/assets/793147/ab925136-8853-4986-ad61-5f675da45f3c">
