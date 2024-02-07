@@ -142,7 +142,7 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 
 ### Q: Can I use the GitHub Copilot Chat
 
-A: It's under investigation and not ETA available yet.
+A: It's under investigation and not ETA available yet. [#380](https://github.com/intitni/CopilotForXcode/issues/380)
 
 ## Codeium
 
