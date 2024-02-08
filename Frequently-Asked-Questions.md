@@ -101,6 +101,12 @@ You can also give the toggle "Trigger command with Accessibility API" in the adv
 
 A: Please re-activate the observations from the menu app. If it happens all the time, consider turning "Re-activate Xcode Inspector when Accessibility API malfunctioning detected" on in the advanced settings.
 
+### Q: Keybindings are not working.
+
+If the keybindings you set in Xcode are not working, it may be an Xcode bug. You can try setting up a keybinding from the System Settings.app > Keyboard > Keyboard Shortcuts > App Shortcuts. 
+
+For example, type `Editor->Copilot->Accept Suggestion` in the menu title field to set up key bindings for the accept suggestion command.
+
 ## GitHub Copilot
 
 ### Q: Host app shows `Server unavailable, please make sure you have installed Node`, or GitHub Copilot not working.
