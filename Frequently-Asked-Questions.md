@@ -67,10 +67,6 @@ If the button in the app doesn't work, please try **one of** the following:
 
 A: Please check if the [Accessibility API permission](https://github.com/intitni/CopilotForXcode#granting-permissions-to-the-app) is set up correctly.
 
-### Q: I turned on real-time suggestions, but nothing happened
-
-A: Try typing something in the editor and wait for a little while, if you see an animation from the real-time suggestion indicator or the floating widget, that means the real-time suggestion is correctly triggered. 
-
 ### Q: I quit the service app accidentally, how do I restart it?
 
 A: Every time you run a command, open Xcode, open Copilot for Xcode.app, the service app will be launched.
@@ -165,6 +161,10 @@ A: You can turn on the verbose log toggle from the Codeium service settings to v
 A: It's under investigation and no ETA available yet.
 
 ## Suggestion 
+
+### Q: I turned on real-time suggestions, but nothing happened
+
+A: Try typing something in the editor and wait for a little while, if you see an animation from the real-time suggestion indicator or the floating widget, that means the real-time suggestion is correctly triggered. 
 
 ### Q: The editor jumps when I accept a suggestion
 
