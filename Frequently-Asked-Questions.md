@@ -99,9 +99,13 @@ A: Please re-activate the observations from the menu app. If it happens all the 
 
 ### Q: Keybindings are not working.
 
-If the keybindings you set in Xcode are not working, it may be an Xcode bug. You can try setting up a keybinding from the [System Settings.app > Keyboard > Keyboard Shortcuts > App Shortcuts](https://support.apple.com/en-mk/guide/mac-help/mchlp2271/mac). 
+A: If the keybindings you set in Xcode are not working, it may be an Xcode bug. You can try setting up a keybinding from the [System Settings.app > Keyboard > Keyboard Shortcuts > App Shortcuts](https://support.apple.com/en-mk/guide/mac-help/mchlp2271/mac). 
 
 For example, type `Editor->Copilot->Accept Suggestion` in the menu title field to set up a keybinding for the accept suggestion command.
+
+### Q: The app seems to make typing in Xcode slower.
+
+A: Please try turning up the debounce value in the suggestion feature. I am still looking for a best value.
 
 ## GitHub Copilot
 
@@ -189,6 +193,10 @@ A: To access GPT-4 models, please check [the link from OpenAI](https://help.open
 A: The bot doesn't know what model it's using, but I will try to reply to you as if it knows. 
 
 You can get the correct answer from ChatGPT because they have added this information to the system prompt for you. But every token is money, we didn't include this in the system prompt.
+
+### Q: The model is responding with weird content that is not readable.
+
+A: Please make sure the temperature of the chat feature and the chat tab is lower than 1. A higher temperature will make the bot too creative and generate weird response that human can't read.
 
 ## Plus License
 
