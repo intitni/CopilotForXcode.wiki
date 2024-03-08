@@ -154,6 +154,8 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 
 A: It's under investigation and no ETA available yet. [#380](https://github.com/intitni/CopilotForXcode/issues/380)
 
+For now, you can use [copilot-gpt4-service](https://github.com/aaamoon/copilot-gpt4-service) as a workaround.
+
 ## Codeium
 
 ### Q: Codeium not generating suggestions.
