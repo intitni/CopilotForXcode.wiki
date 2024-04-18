@@ -20,6 +20,11 @@ A: You don't have to keep the host app running. The service app will launch when
 
 A: Please make sure `Copilot` is turned on in `System Settings.app > Privacy & Security > Extensions > Xcode Source Editor Extension`.
 
+If you can't find this settings page, please try 
+
+- Renaming Xcode.app to something else and rename it back.
+- Moving Xcode.app out of the Applications folder and move it back.
+
 ### Q: The extension says it can't connect to the XPC service/helper or the XPC Service version loading never ends.
 
 A: Please make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
