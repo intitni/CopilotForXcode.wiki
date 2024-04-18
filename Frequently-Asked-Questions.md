@@ -166,14 +166,6 @@ A: It's under investigation and no ETA available yet.
 
 ## Suggestion 
 
-### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
-
-A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
-
-Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
-
-You can also give the toggle "Trigger command with Accessibility API" in the advanced settings. Please open an issue if this toggle fixes the problem.
-
 ### Q: I turned on real-time suggestions, but nothing happened
 
 A: Try typing something in the editor and wait for a little while, if you see an animation from the real-time suggestion indicator or the floating widget, that means the real-time suggestion is correctly triggered. 
@@ -183,6 +175,14 @@ A: Try typing something in the editor and wait for a little while, if you see an
 A: It happens when the "Copilot" menu grays out or you have enabled "Always accept suggestion with Accessibility API" in the advanced tab.
 
 For the first case, please restart Xcode.
+
+### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
+
+A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
+
+Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
+
+You can also give the toggle "Trigger command with Accessibility API" in the advanced settings. Please open an issue if this toggle fixes the problem.
 
 ### Q: I can't accept suggestions with tab
 
