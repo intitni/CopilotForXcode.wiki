@@ -184,6 +184,12 @@ A: It happens when the "Copilot" menu grays out or you have enabled "Always acce
 
 For the first case, please restart Xcode.
 
+### Q: I can't accept suggestions with tab
+
+A: Please 
+1. check that the toggle is on. 
+2. Restart macOS. (It can be a macOS bug)
+
 ## Chat
 
 ### Q: I have subscribed to ChatGPT Plus but..
@@ -223,3 +229,7 @@ If you can't access the order details on Lemon Squeezy, you can [contact me](mai
 ### Q: Will it work in future Xcode updates?
 
 A: I don't know. This extension uses many tricks to do its job, and these tricks can break in the future. 
+
+### Q: How to delete this app?
+
+A: Quit Xcode. Move Copilot for Xcode.app to the trash bin. Delete `~/Library/Application Support/com.intii.copilotforxcode`.
