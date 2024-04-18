@@ -91,14 +91,6 @@ Please ensure that you have enabled the Source Editor Extension in the System Se
 
 A: If it only happens after updating Copilot for Xcode, It's an expected behavior, please restart Xcode to to let it reload the extension to finish the update. If it happens in other cases, please open an issue to let me know.
 
-### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
-
-A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
-
-Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
-
-You can also give the toggle "Trigger command with Accessibility API" in the advanced settings. Please open an issue if this toggle fixes the problem.
-
 ### Q: The app loses track of Xcode.
 
 A: Please re-activate the observations from the menu app. If it happens all the time, consider turning "Re-activate Xcode Inspector when Accessibility API malfunctioning detected" on in the advanced settings.
@@ -173,6 +165,14 @@ A: You can turn on the verbose log toggle from the Codeium service settings to v
 A: It's under investigation and no ETA available yet.
 
 ## Suggestion 
+
+### Q: I clicked the accept button but nothing happened. (or using keybindings, tab)
+
+A: If the accept button/keybinding/tab doesn't work, it's very likely the Copilot menu in Xcode - Menu Bar - Editor is greyed out. It's an Xcode bug that usually happens right after you update the extension. It can only be cured by restarting Xcode. So please remember to restart Xcode after updating the extension.
+
+Another possible cause is you have multiple versions of Copilot for Xcode.app on your Mac, and Xcode is confused by them.
+
+You can also give the toggle "Trigger command with Accessibility API" in the advanced settings. Please open an issue if this toggle fixes the problem.
 
 ### Q: I turned on real-time suggestions, but nothing happened
 
