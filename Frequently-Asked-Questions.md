@@ -27,20 +27,20 @@ If you can't find this settings page, please try
 
 ### Q: The extension says it can't connect to the extension service or the extension service version loading never ends.
 
-A: Please make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
+A: Please try the following solutions one by one. 
 
-Please try the following solutions one by one. 
+1. Make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
 
-1. Using the setup launch agent button to set up the launch agent and restart the app. 
+2. Using the setup launch agent button to set up the launch agent and restart the app. 
 
-2. Check if the toggle in System Settings > General > Login Items > Allow in the Background > Copilot for Xcode is off. Turn it on if it is.
+3. Check if the toggle in System Settings > General > Login Items > Allow in the Background > Copilot for Xcode is off. Turn it on if it is.
 
-3. Reinstall the launch agent with the following step:
+4. Reinstall the launch agent with the following step:
     1. Delete Copilot for Xcode.app, make sure it's also not in the trash bin.
     2. Restart Mac, so that it will clean the list up.
     3. Install the app again in the Applications folder.
 
-4. If the button in the app doesn't work, please try setting it up manually:
+5. If the button in the app doesn't work, please try setting it up manually:
   
     1. Create `com.intii.CopilotForXcode.ExtensionService.plist` and put it inside `~/Library/LaunchAgents`.
 
