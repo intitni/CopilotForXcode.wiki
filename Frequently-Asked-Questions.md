@@ -29,7 +29,7 @@ If you can't find this settings page, please try
 
 A: Please try the following solutions one by one. 
 
-1. Make sure the app is in the Applications folder. If there are multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
+1. Make sure the app is in the Applications folder. If multiple versions of the extension exist on your machine, it's also possible that Xcode is using the older version of the extension.
 
 2. Using the setup launch agent button to set up the launch agent and restart the app. 
 
