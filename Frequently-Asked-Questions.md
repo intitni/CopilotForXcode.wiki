@@ -25,7 +25,7 @@ If you can't find this settings page, please try
 - Renaming Xcode.app to something else and rename it back.
 - Moving Xcode.app out of the Applications folder and move it back.
 
-### Q: The extension says it can't connect to the service extension or the service extension version loading never ends.
+### Q: The extension says it can't connect to the extension service or the extension service version loading never ends.
 
 A: Please make sure the app is in the Applications folder. If you are installing multiple versions of the extension on your machine, it's also possible that Xcode is using the older version of the extension.
 
