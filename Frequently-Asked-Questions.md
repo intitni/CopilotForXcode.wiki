@@ -195,6 +195,12 @@ A: Please
 1. check that the toggle is on. 
 2. Restart macOS. (It can be a macOS bug)
 
+### Q: I can't get suggestions at all
+
+A: If you can't get suggestions for files located in the Downloads or the Desktop folder that requires specific permission, please go to System Settings.app > Privacy & Security > Files and Folders to make sure the permission to CopilotForXcodeExtensionService are on. 
+
+If this is not the case, and you do see the circular widget animating as you type, please check the other sections about the suggestion services for details.
+
 ## Chat
 
 ### Q: I have subscribed to ChatGPT Plus but..
