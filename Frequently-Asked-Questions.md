@@ -12,6 +12,10 @@
 
 ## The App
 
+### Q: Is the pre-compiled version identical to the open source version?
+
+A: No. You can see it as a fork of the open source version.
+
 ### Q: Do I have to keep the app running?
 
 A: You don't have to keep the host app running. The service app will launch whenever Xcode launches or a command is called. If the service app crashes, you can run a command to restart it.
