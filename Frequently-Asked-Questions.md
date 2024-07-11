@@ -159,9 +159,13 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 
 ### Q: Can I use the GitHub Copilot Chat
 
-A: It's under investigation and no ETA available yet. [#380](https://github.com/intitni/CopilotForXcode/issues/380)
+A: We have a proof-of-concept version of GitHub Copilot chat support. To use it, you have to 
+- In GitHub Copilot settings, turn of "Pretend IDE to be VSCode"
+- In Chat settings, change the chat model to "GitHub Copilot (poc)"
 
-For now, you can use [copilot-gpt4-service](https://github.com/aaamoon/copilot-gpt4-service) as a workaround.
+Please note that system prompt and temperature will have no effect to GitHub Copilot chat. GitHub Copilot chat can't be used as a utility model.
+
+For any updates, please refer to this issue [#380](https://github.com/intitni/CopilotForXcode/issues/380).
 
 ## Codeium
 
@@ -171,7 +175,7 @@ A: You can turn on the verbose log toggle from the Codeium service settings to v
 
 ### Q: Can I use the Codeium Chat
 
-A: It's under investigation and no ETA available yet.
+A: You can use the built-in Codeium chat tab to access Codeium chat. We do plan to integrate it more deeply into the app, no ETA yet.
 
 ## Suggestion 
 
