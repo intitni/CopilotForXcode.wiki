@@ -160,8 +160,10 @@ A: The error is posted by the GitHub Copilot language server. Most of the time y
 ### Q: Can I use the GitHub Copilot Chat
 
 A: We have a proof-of-concept version of GitHub Copilot chat support. To use it, you have to 
-- In GitHub Copilot settings, turn of "Pretend IDE to be VSCode"
+- In GitHub Copilot settings, turn on "Pretend IDE to be VSCode"
 - In Chat settings, change the chat model to "GitHub Copilot (poc)"
+
+This implementation uses the language server to access GitHub Copilot chat, so I believe it's safe to use. But again, whether this is allowed is up to GitHub's policy.
 
 Please note that system prompt and temperature will have no effect to GitHub Copilot chat. GitHub Copilot chat can't be used as a utility model.
 
