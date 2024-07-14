@@ -15,8 +15,9 @@
 - https://github.com/
   - when it updates/install the Codeium language server.
   - when it updates/install the GitHub Copilot language server.
-  - when it checks for update for Copilot for Xcode.app
   - when it downloads an update of Copilot for Xcode.app
+- https://copilotforxcode.intii.com
+  - when it checks for updates of Copilot for Xcode.app
 
 ## From CopilotForXcodeExtensionService.app
 
@@ -33,6 +34,9 @@
 - https://github.com/
   - when it updates the Codeium language server.
   - when it updates the GitHub Copilot language server.
+  - when it downloads an update of Copilot for Xcode.app
+- https://copilotforxcode.intii.com
+  - when it checks for updates of Copilot for Xcode.app
 
 ## From Node (Runs the GitHub Copilot language server)
 
