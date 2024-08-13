@@ -46,7 +46,7 @@ A: Please try the following solutions one by one.
 
 5. If the button in the app doesn't work, please try setting it up manually:
   
-    1. Create `com.intii.CopilotForXcode.ExtensionService.plist` and put it inside `~/Library/LaunchAgents`.
+    1. Create `com.intii.CopilotForXcode.CommunicationBridge.plist` and put it inside `~/Library/LaunchAgents`.
 
         This is an example of the .plist file. Please note that the application path may need to be adjusted based on your installation location.
 
@@ -56,26 +56,27 @@ A: Please try the following solutions one by one.
         <plist version="1.0">
         <dict>
             <key>Label</key>
-            <string>com.intii.CopilotForXcode.ExtensionService</string>
+            <string>com.intii.CopilotForXcode.CommunicationBridge</string>
             <key>Program</key>
-            <string>/Applications/Copilot for Xcode.app/Contents/Applications/CopilotForXcodeExtensionService.app/Contents/MacOS/CopilotForXcodeExtensionService</string>
+            <string>/Applications/Copilot for Xcode.app/Contents/Applications/CommunicationBridge</string>
             <key>MachServices</key>
             <dict>
-                <key>com.intii.CopilotForXcode.ExtensionService</key>
+                <key>com.intii.CopilotForXcode.CommunicationBridge</key>
                 <true/>
             </dict>
             <key>AssociatedBundleIdentifiers</key>
             <array>
                 <string>com.intii.CopilotForXcode</string>
                 <string>com.intii.CopilotForXcode.ExtensionService</string>
+                <string>com.intii.CopilotForXcode.CommunicationBridge</string>
             </array>
         </dict>
         </plist>
         ```
     2. After creating the file, run these from the terminal: 
         ```
-        chmod 755 ~/Library/LaunchAgents/com.intii.CopilotForXcode.ExtensionService.plist
-        launchctl load ~/Library/LaunchAgents/com.intii.CopilotForXcode.ExtensionService.plist
+        chmod 755 ~/Library/LaunchAgents/com.intii.CopilotForXcode.CommunicationBridge.plist
+        launchctl load ~/Library/LaunchAgents/com.intii.CopilotForXcode.CommunicationBridge.plist
         ```
 
 ### Q: The extension complains that it has no access to the Accessibility API
